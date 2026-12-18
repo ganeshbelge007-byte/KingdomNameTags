@@ -1,0 +1,20 @@
+# KingdomNameTags - Paper 26.3
+# MiniMessage formatting is supported for prefix/suffix.
+# PlaceholderAPI placeholders work when PlaceholderAPI is installed.
+update-interval-ticks: 20
+
+nametag:
+  prefix: "<gray>[<aqua>%player_world%</aqua>]</gray> "
+  suffix: " <dark_gray>|</dark_gray> <white>%player_kills% K</white>"
+  refresh-on-join: true
+
+below-name:
+  enabled: true
+  # Supported: KILLS, DEATHS, HEALTH, LEVEL
+  stat: KILLS
+  title: "<red>❤ Stats</red>"
+
+messages:
+  no-permission: "<red>You don't have permission."
+  reloaded: "<green>KingdomNameTags config reloaded."
+  usage: "<yellow>Use: /kogtags reload"

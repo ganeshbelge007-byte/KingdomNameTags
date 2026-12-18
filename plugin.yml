@@ -1,0 +1,14 @@
+name: KingdomNameTags
+version: 1.0.0
+main: me.kingdomog.nametags.KingdomNameTags
+api-version: '26.3'
+author: Kingdom OG
+softdepend: [PlaceholderAPI]
+commands:
+  kogtags:
+    description: Reload KingdomNameTags configuration
+    usage: /kogtags reload
+    permission: kingdomnametags.admin
+permissions:
+  kingdomnametags.admin:
+    default: op
